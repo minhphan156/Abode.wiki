@@ -3,7 +3,8 @@
 
 '''Landingpage:
 
-{
+Backend sends to Frontend:
+ {
    header:{
        cityName:String,
        head:url,
@@ -26,28 +27,70 @@
        rates:,
        price:
    },
-  featureDestination(6): {
+   featureDestination(6): {
             city:
             picurl:
        }
-}
+ }
+
 ----
 
 '''Search Widget:
-Please Add
+
+Frontend sends to Backend:
+ {
+    destinationName,
+    checkIn,
+    checkOut,
+    numberRooms
+ }
 ----
 
 
 '''Search Overview:
-Please Add
+
+Frontend sends to Backend:
+ {
+   hotelID
+ }
+
+
+Backend sends to Frontend:
+ {
+     Array of 20 hotels based on order in db and page number should be returned. The array includes preview info of the 
+     hotels that match the request.
+ }
 ----
 
 
 '''Individual Hotel Overview:
-Please Add
+
+Backend sends to Frontend:
+ {
+     All details of the hotel shall be returned.
+ }
+----
+
+''' Payment/Booking Page:
+
+Frontend sends to Backend:
+ {
+   hotelID,
+   roomID,
+   checkIn,
+   checkOut,
+   numberRooms
+ }
 ----
 
 
+
 '''Confirmation Page:
-Please Add
+
+Backend sends to Frontend:
+ {
+     Re-check availability for synchronization purposes (maybe someone booked a room simultaneously). Return whether 
+     booking was successful. If yes, return booking confirmation number. Store reservation (if signed in user also in 
+     his/her profile). Store reservation also on the hotel side (set room(s) to unavailable).
+ }
 ----
