@@ -1,7 +1,7 @@
-** THIS SITE IS A WORK IN PROGRESS**
+++++THIS SITE IS A WORK IN PROGRESS++++
 
-**Landingpage:**
 
+'''Landingpage:
 
 {
    header:{
@@ -30,25 +30,24 @@
             city:
             picurl:
        }
-
 }
+----
+
+'''Search Widget:
+Please Add
+----
 
 
-**Search Widget:**
-
-adf
-
-
-**Search Overview:**
-
-adf
+'''Search Overview:
+Please Add
+----
 
 
-**Individual Hotel Overview:**
+'''Individual Hotel Overview:
+Please Add
+----
 
-adf
 
-
-**Confirmation Page:**
-
-asdf
+'''Confirmation Page:
+Please Add
+----
