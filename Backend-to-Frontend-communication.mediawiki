@@ -37,7 +37,7 @@ Backend sends to Frontend(EXPECT UPDATE):
 
 '''Search Widget:
 
-Frontend sends to Backend(DONE):
+Frontend sends to Backend(EXPECT UPDATE for individual hotel search and city):
  {
     destinationName,
     checkIn,
