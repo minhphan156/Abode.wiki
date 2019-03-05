@@ -3,7 +3,7 @@
 
 '''Landingpage:
 
-Backend sends to Frontend:
+Backend sends to Frontend(EXPECT UPDATE):
  {
    header:{
        cityName:String,
@@ -37,7 +37,7 @@ Backend sends to Frontend:
 
 '''Search Widget:
 
-Frontend sends to Backend:
+Frontend sends to Backend(DONE):
  {
     destinationName,
     checkIn,
@@ -49,27 +49,27 @@ Frontend sends to Backend:
 
 '''Search Overview:
 
-Frontend sends to Backend:
+Frontend sends to Backend(EXPECT UPDATE):
  {
    hotelID
  }
 
 
-Backend sends to Frontend:
+Backend sends to Frontend(EXPECT UPDATE):
  [{
    name:String,
    price:Number, (lowest price in db)
    star_rates:Number,
    guest_rate:Number,
    img:String (url of the img),
-   package:String (url package to individual page)
+   package:String (url package to individual page Caffrey needs to check with Vinny)
  }]
 ----
 
 
 '''Individual Hotel Overview:
 
-Backend sends to Frontend:
+Backend sends to Frontend(EXPECT UPDATE):
  {
      name:String,
      street:String,
@@ -91,25 +91,28 @@ Backend sends to Frontend:
 
 ''' Payment/Booking Page:
 
-Frontend sends to Backend:
+Frontend sends to Backend(DONE):
  {
    hotelID,
    roomType,
    checkIn,
    checkOut,
-   numberRooms
+   numberRooms,
+   Firstname,
+   Lastname,
+   emaeil
  }
 ----
 
 
 
-'''Confirmation Page:
+'''Confirmation Page(DONE):
 
 Backend sends to Frontend:
      (Re-check availability for synchronization purposes (maybe someone booked a room simultaneously). Return whether 
      booking was successful. If yes, return booking confirmation number. Store reservation (if signed in user also in 
      his/her profile). Store reservation also on the hotel side (set room(s) to unavailable).)
-     success:{ bookingid:String }
-     fail:{errorMessage:String} (same id for same dates || room not avaliable)
+     success:{ bookingID:String }
+     fail:{error:String} (same id for same dates || room not avaliable)
 
 ----
