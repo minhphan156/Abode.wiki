@@ -58,6 +58,9 @@ Frontend sends to Backend(EXPECT UPDATE):
 Backend sends to Frontend(EXPECT UPDATE):
  [{
    name:String,
+   hotelID:String,
+   street:String,
+   city:String,
    price:Number, (lowest price in db)
    star_rates:Number,
    guest_rate:Number,
@@ -72,6 +75,7 @@ Backend sends to Frontend(EXPECT UPDATE):
 Backend sends to Frontend(EXPECT UPDATE):
  {
      name:String,
+     hotelID:String
      street:String,
      city:String,
      img: Array,
