@@ -12,7 +12,7 @@ Backend sends to Frontend:
    deals1: {
        name:String,
        picurl:url,
-       rates:,
+       rates:Number,
        price:
    },
    deals2: {
@@ -27,10 +27,10 @@ Backend sends to Frontend:
        rates:,
        price:
    },
-   featureDestination(6): {
-            city:
+   featureDestination(array of 6 item): [{
+            cityName:
             picurl:
-       }
+       }]
  }
 
 ----
@@ -56,10 +56,14 @@ Frontend sends to Backend:
 
 
 Backend sends to Frontend:
- {
-     Array of 20 hotels based on order in db and page number should be returned. The array includes preview info of the 
-     hotels that match the request.
- }
+ [{
+   name:String,
+   price:Number, (lowest price in db)
+   star_rates:Number,
+   guest_rate:Number,
+   img:String (url of the img),
+   package:String (url package to individual page)
+ }]
 ----
 
 
@@ -67,7 +71,21 @@ Backend sends to Frontend:
 
 Backend sends to Frontend:
  {
-     All details of the hotel shall be returned.
+     name:String,
+     street:String,
+     city:String,
+     img: Array,
+     price:{ 
+          singlePrice:{type:Number }
+          doublePrice:{type:Number }
+          kingPrice:{type:Number }
+          studioPrice:{type:Number }
+         },
+     star_rating:Number,
+     guest_rating:Number,
+     guest_review:String,
+     amenities:Array,
+     airports:Array
  }
 ----
 
@@ -76,7 +94,7 @@ Backend sends to Frontend:
 Frontend sends to Backend:
  {
    hotelID,
-   roomID,
+   roomType,
    checkIn,
    checkOut,
    numberRooms
@@ -88,9 +106,10 @@ Frontend sends to Backend:
 '''Confirmation Page:
 
 Backend sends to Frontend:
- {
-     Re-check availability for synchronization purposes (maybe someone booked a room simultaneously). Return whether 
+     (Re-check availability for synchronization purposes (maybe someone booked a room simultaneously). Return whether 
      booking was successful. If yes, return booking confirmation number. Store reservation (if signed in user also in 
-     his/her profile). Store reservation also on the hotel side (set room(s) to unavailable).
- }
+     his/her profile). Store reservation also on the hotel side (set room(s) to unavailable).)
+     success:{ bookingid:String }
+     fail:{errorMessage:String} (same id for same dates || room not avaliable)
+
 ----
