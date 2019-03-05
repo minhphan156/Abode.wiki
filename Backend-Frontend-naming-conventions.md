@@ -1,9 +1,53 @@
-# Landingpage:
+** THIS SITE IS A WORK IN PROGRESS**
 
-# Search Widget:
+**Landingpage:**
 
-# Search Overview:
+{
+   header:{
+       cityName:String,
+       head:url,
+   },
+   deals1: {
+       name:String,
+       picurl:url,
+       rates:,
+       price:
+   },
+   deals2: {
+       name:String,
+       picurl:url,
+       rates:,
+       price:
+   },
+   deals3: {
+       name:String,
+       picurl:url,
+       rates:,
+       price:
+   },
+  featureDestination(6): {
+            city:
+            picurl:
+       }
 
-# Individual Hotel Overview:
+}
 
-# Confirmation Page:
+
+**Search Widget:**
+
+adf
+
+
+**Search Overview:**
+
+adf
+
+
+**Individual Hotel Overview:**
+
+adf
+
+
+**Confirmation Page:**
+
+asdf
