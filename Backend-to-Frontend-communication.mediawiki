@@ -50,6 +50,7 @@ Frontend sends to Backend(EXPECT UPDATE for individual hotel search and city):
 '''Search Overview:
 
 Frontend sends to Backend(EXPECT UPDATE):
+
 for going to individual page:
  {
    hotelID
