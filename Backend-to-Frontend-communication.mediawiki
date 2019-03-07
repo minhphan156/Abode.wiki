@@ -67,11 +67,11 @@ for going to the next page of the search overview
  }
 for SORTING:
  {
-   Caffrey, please fill
+   Caffrey said he will think about it
  };
 for FILTER:
  {
-   Caffrey, please fill
+   Caffrey said he will think about it
  };
 
 
