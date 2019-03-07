@@ -90,11 +90,11 @@ Backend sends to Frontend(EXPECT UPDATE):
 
 for SORTING:
  {
-   Caffrey, please fill
+   should be the same thing with different orders
  };
 for FILTER:
  {
-   Caffrey, please fill
+   should be the same thing with different orders
  };
 
 ----
@@ -134,7 +134,9 @@ Frontend sends to Backend(DONE):
    numberRooms,
    Firstname,
    Lastname,
-   email
+   email,
+   subtotal,
+   discounts,
  }
 ----
 
@@ -156,23 +158,31 @@ Backend sends to Frontend:
 
 Backend sends to Frontend:
  {
-   Caffrey, please fill
+   Caffrey said he will think about it
  }
 
 
 ----
 
 
-'''Cancellation Page:
+'''Cancellation Page(EXPECT UPDATE):
 
 Frontend sends to Backend:
  {
-   Caffrey, please fill
+   bookingID
  }
 
 Backend sends to Frontend:
- {
-   Caffrey, please fill
+{
+  {
+   success:"successfuly cancel",
+    code:200 
+  }
+   or
+   {
+     error:"not able to cancel",
+     code:400
+   }
  }
 
 
