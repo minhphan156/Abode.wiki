@@ -88,7 +88,6 @@ Backend sends to Frontend(EXPECT UPDATE):
    star_rates:Number,
    guest_rate:Number,
    img:String (url of the img),
-   package:String (url package to individual page Caffrey needs to check with Vinny)
  }]
 
 for SORTING:
