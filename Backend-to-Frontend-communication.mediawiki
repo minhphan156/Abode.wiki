@@ -1,6 +1,4 @@
 
-
-
 '''Landingpage:
 
 Backend sends to Frontend(EXPECT UPDATE):
@@ -44,6 +42,10 @@ Frontend sends to Backend(EXPECT UPDATE for individual hotel search and city):
     checkOut,
     numberRooms
  }
+for going to individual page:
+ {
+   hotelID
+ };
 ----
 
 
@@ -63,6 +65,14 @@ for going to the next page of the search overview
     numberRooms,
     pageNumber(or lastIndex (caffrey will explain this))
  }
+for SORTING:
+ {
+   Caffrey, please fill
+ };
+for FILTER:
+ {
+   Caffrey, please fill
+ };
 
 
 Backend sends to Frontend(EXPECT UPDATE):
@@ -77,6 +87,16 @@ Backend sends to Frontend(EXPECT UPDATE):
    img:String (url of the img),
    package:String (url package to individual page Caffrey needs to check with Vinny)
  }]
+
+for SORTING:
+ {
+   Caffrey, please fill
+ };
+for FILTER:
+ {
+   Caffrey, please fill
+ };
+
 ----
 
 
@@ -114,7 +134,7 @@ Frontend sends to Backend(DONE):
    numberRooms,
    Firstname,
    Lastname,
-   emaeil
+   email
  }
 ----
 
@@ -130,3 +150,34 @@ Backend sends to Frontend:
      fail:{error:String} (same id for same dates || room not avaliable)
 
 ----
+
+
+'''History Page:
+
+Backend sends to Frontend:
+ {
+   Caffrey, please fill
+
+ }
+
+
+----
+
+
+'''Cancellation Page:
+
+Frontend sends to Backend:
+ {
+   Caffrey, please fill
+
+ }
+
+Backend sends to Frontend:
+ {
+   Caffrey, please fill
+
+ }
+
+
+----
+
