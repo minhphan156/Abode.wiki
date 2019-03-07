@@ -152,7 +152,8 @@ Backend sends to Frontend:
      booking was successful. If yes, return booking confirmation number. Store reservation (if signed in user also in 
      his/her profile). Store reservation also on the hotel side (set room(s) to unavailable).)
      success:{ bookingID:String }
-     fail:{error:String} (same id for same dates || room not avaliable)
+     fail:{error1:String} (same id for same dates) || 
+          {error2:String} (rooms not available)
 
 ----
 
