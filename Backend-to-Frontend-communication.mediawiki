@@ -103,7 +103,7 @@ for FILTER:
 
 
 '''Individual Hotel Overview:
-
+GET /api/individualsearchresult/individual-search-result/:id
 Backend sends to Frontend(EXPECT UPDATE):
  {
      name:String,
