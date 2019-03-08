@@ -43,11 +43,16 @@ Frontend sends to Backend(EXPECT UPDATE for individual hotel search and city):
     destinationName,
     checkIn,
     checkOut,
-    numberRooms
+    numRooms,
+    pageNumber,        // This should equal 1
+    lastIndex,         // This should equal 0
  }
 for going to individual page:
  {
-   hotelID
+   hotelID,
+   checkIn,            // Optional (if user filled out)
+   checkOut            // Optional (if user filled out)
+   numRooms,           // Optional (if user filled out)
  };
 ----
 
@@ -58,15 +63,22 @@ Frontend sends to Backend(EXPECT UPDATE):
 
 for going to individual page:
  {
-   hotelID
+   hotelID,
+   checkIn,            // Optional (if user filled out)
+   checkOut,           // Optional (if user filled out)
+   numRooms,           // Optional (if user filled out)
  };
-for going to the next page of the search overview
+
+for going to the first or next page of the search overview
  {
     destinationName,
     checkIn,
     checkOut,
-    numberRooms,
-    pageNumber(or lastIndex (caffrey will explain this))
+    numRooms,
+    pageNumber,      // Update when Backend responds
+    lastIndex,       // Frontend, don't worry about this 
+                     // Then update when Backend responds
+                     // (Contact Vinny or Caffery for questions)
  }
 for SORTING:
  {
@@ -133,7 +145,7 @@ Frontend sends to Backend(DONE):
    roomType,
    checkIn,
    checkOut,
-   numberRooms,
+   numRooms,
    Firstname,
    Lastname,
    email,
