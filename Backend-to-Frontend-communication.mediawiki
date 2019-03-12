@@ -115,8 +115,8 @@ for FILTER:
 
 
 '''Individual Hotel Overview:
-GET /api/individualsearchresult/individual-search-result/:id
-Backend sends to Frontend(EXPECT UPDATE):
+GET /api/hotel/individual
+Backend sends to Frontend(DONE):
  {
      name:String,
      hotelID:String
@@ -133,7 +133,11 @@ Backend sends to Frontend(EXPECT UPDATE):
      guest_rating:Number,
      guest_review:String,
      amenities:Array,
-     airports:Array
+     airports:Array,
+    singleAvailability: boolean,
+    doubleAvailability: boolean,
+    kingAvailability: boolean,
+    studioAvailability: boolean,
  }
 ----
 
