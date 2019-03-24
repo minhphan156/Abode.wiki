@@ -88,16 +88,16 @@ for FILTER:
  {
      amenities:{ 	
         free_wifi: Boolean,       //1 when box is checked, 0 when not checked
-	pool: Boolean,
-	free_parking: Boolean,
-	pet_friendly: Boolean,
-	free_breakfast: Boolean,
+        pool: Boolean,
+        free_parking: Boolean,
+        pet_friendly: Boolean, 
+        free_breakfast: Boolean,
 	},
      star_rating: Number,
      review_score: Number,
      price:{
         low_marker: Number,
-	high_marker: Number,
+        high_marker: Number,
      }
  }
 
