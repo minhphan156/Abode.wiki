@@ -87,7 +87,7 @@ for SORTING:
 for FILTER:
  {
      amenities:{ 	
-        free_wifi: Boolean, //1 when box is checked, 0 when not checked. 
+        free_wifi: Boolean, //1 when box is checked, 0 when not checked
 	pool: Boolean,
 	free_parking: Boolean,
 	pet_friendly: Boolean,
@@ -95,11 +95,11 @@ for FILTER:
 	},
      star_rating: Number,
      review_score: Number,
-     price: {
+     price:{
         low_marker: Number,
 	high_marker: Number
-	}
-};
+     }
+ }
 
 
 Backend sends to Frontend(EXPECT UPDATE):
