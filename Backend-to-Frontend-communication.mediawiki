@@ -261,11 +261,7 @@ Backend sends to Frontend:
   }
 
   Backend sends to Frontend:
-  success:
-  {
-    message:"Successfully change",
-    code:"200"
-  }
+
   
   fail:
   {
@@ -276,6 +272,11 @@ Backend sends to Frontend:
   {
     message:"Fail to change"
     code: 400
+  }  
+  success:
+  {
+    message:"Successfully change",
+    code:"200"
   }
 
 ----
