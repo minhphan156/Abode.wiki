@@ -96,10 +96,10 @@ for FILTER:
      star_rating: Number,
      review_score: Number,
      price: {
-        low_marker: Number
+        low_marker: Number,
 	high_marker: Number
 	}
- };
+};
 
 
 Backend sends to Frontend(EXPECT UPDATE):
