@@ -92,7 +92,7 @@ for FILTER:
         free_parking: Boolean,
         pet_friendly: Boolean, 
         free_breakfast: Boolean,
-	},
+     },
      star_rating: Number,
      review_score: Number,
      price:{
