@@ -82,11 +82,23 @@ for going to the first or next page of the search overview
  }
 for SORTING:
  {
-   Caffrey said he will think about it
+     sortBy: String; //property of hotel, price for asc, -price for desc
  };
 for FILTER:
  {
-   Caffrey said he will think about it
+     amenities:{ 	
+        free_wifi: Boolean; //1 when box is checked, 0 when not checked. 
+	pool: Boolean;
+	free_parking: Boolean;
+	pet_friendly: Boolean;
+	free_breakfast: Boolean;
+	}
+     star_rating: Number
+     review_score: Number
+     price: {
+        low_marker: Number
+	high_marker: Number
+	}
  };
 
 
