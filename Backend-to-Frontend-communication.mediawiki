@@ -187,10 +187,43 @@ Backend sends to Frontend:
 
 '''History Page:
 
+for logged in user(EXPECT UPDATE):
+ Backend sends to Frontend:
+   result: [{
+     hotelName:String,
+     check_in_date:Date,
+     check_out_date:Date,
+     typeOfRoom:String,
+     numOfRoom:Number,
+     status:Number(0 or 1 or 2 or 3),
+     changed:Boolean,
+     new_check_in_date:Date or null,
+     new_check_out_date:Date or null,
+     subtotal:Number,
+     discount:Number
+    }]
+
+for not-logged in user:(DONE)
+Frontend sends to Backend:
+{
+  bookingID:
+  lastname or email(ask our PO which one they like):
+}
+
 Backend sends to Frontend:
- {
-   Caffrey said he will think about it
- }
+ result:{
+   hotelName:String,
+   check_in_date:Date,
+   check_out_date:Date,
+   typeOfRoom:String,
+   numOfRoom:Number,
+   status:Number(0 or 1 or 2 or 3),
+   changed:Boolean,
+   new_check_in_date:Date or null,
+   new_check_out_date:Date or null,
+   subtotal:Number,
+   discount:Number
+  }
 
 
 ----
@@ -204,7 +237,7 @@ Frontend sends to Backend:
  }
 
 Backend sends to Frontend:
-{
+ {
   {
    success:"successfuly cancel",
     code:200 
@@ -219,3 +252,30 @@ Backend sends to Frontend:
 
 ----
 
+'''Change Reservation:
+ Frontend sends to Backend:
+  {
+    bookingID:
+    newCheckIn:
+    newCheckOut:
+  }
+
+  Backend sends to Frontend:
+  success:
+  {
+    message:"Successfully change",
+    code:"200"
+  }
+  
+  fail:
+  {
+    message:"no room available at that date",
+    code: 409
+  }
+  or
+  {
+    message:"Fail to change"
+    code: 400
+  }
+
+----
