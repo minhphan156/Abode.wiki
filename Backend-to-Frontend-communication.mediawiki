@@ -190,6 +190,8 @@ Backend sends to Frontend:
 for logged in user(EXPECT UPDATE):
  Backend sends to Frontend:
    result: [{
+     img:String (url of the img),
+     city:String,
      hotelName:String,
      check_in_date:Date,
      check_out_date:Date,
