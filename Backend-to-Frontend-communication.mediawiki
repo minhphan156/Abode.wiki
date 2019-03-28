@@ -82,7 +82,8 @@ for going to the first or next page of the search overview
  }
 for SORTING:
  {
-     sortBy: String; //property of hotel, price for asc, -price for desc
+     sortObject: String; //property of hotel, price for asc, -price for desc
+                         //sortObject can be price, name, star rating, or guest rating
  };
 for FILTER:
  {
