@@ -263,6 +263,8 @@ Backend sends to Frontend:
     newCheckOut:
   }
 
+'''api route `/api/booking/changeReservation`
+
   Backend sends to Frontend:
 
   
