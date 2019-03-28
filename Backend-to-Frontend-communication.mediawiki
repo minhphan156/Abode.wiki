@@ -188,6 +188,14 @@ Backend sends to Frontend:
 
 '''History Page:
 
+for logged in user:
+Frontend sends to Backend:
+
+{
+  email:String
+}
+
+
 for logged in user(EXPECT UPDATE):
  Backend sends to Frontend:
    result: [{
@@ -208,6 +216,7 @@ for logged in user(EXPECT UPDATE):
 
 for not-logged in user:(DONE)
 Frontend sends to Backend:
+
 {
   bookingID:
   lastname or email(ask our PO which one they like):
