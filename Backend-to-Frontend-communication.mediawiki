@@ -82,11 +82,23 @@ for going to the first or next page of the search overview
  }
 for SORTING:
  {
+     destinationName,
+     checkIn,
+     checkOut,
+     numRooms,
+     pageNumber,        // This should equal 1
+     lastIndex,         // This should equal 0
      sortObject: String; //property of hotel, price for asc, -price for desc
                          //sortObject can be price, name, star rating, or guest rating
  };
 for FILTER:
  {
+     destinationName,
+     checkIn,
+     checkOut,
+     numRooms,
+     pageNumber,        // This should equal 1
+     lastIndex,         // This should equal 0
      amenities:{ 	
         free_wifi: Boolean,       //1 when box is checked, 0 when not checked
         pool: Boolean,
