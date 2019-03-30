@@ -98,19 +98,16 @@ for FILTER:
      checkOut,
      numRooms,
      pageNumber,        // This should equal 1
-     lastIndex,         // This should equal 0
-     amenities:{ 	
-        free_wifi: Boolean,       //1 when box is checked, 0 when not checked
-        pool: Boolean,
-        free_parking: Boolean,
-        pet_friendly: Boolean, 
-        free_breakfast: Boolean,
-     },
+     lastIndex,         // This should equal 0	
+     free_wifi: Number,       //1 when box is checked, 0 when not checked
+     pool: Number,            //1 when box is checked, 0 when not checked
+     free_parking: Number,    //1 when box is checked, 0 when not checked
+     pet_friendly: Number,    //1 when box is checked, 0 when not checked 
+     free_breakfast: Number,  //1 when box is checked, 0 when not checked
      star_rating: Number,
      review_score: Number,
-     price:{
-        low_marker: Number,
-        high_marker: Number,
+     price_low: Number,
+     price_high: Number
      }
  }
 
