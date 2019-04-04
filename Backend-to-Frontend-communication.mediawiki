@@ -89,7 +89,7 @@ for SORTING:
      pageNumber,        // This should equal 1
      lastIndex,         // This should equal 0
      sortObject: String; //property of hotel, price for asc, -price for desc
-                         //sortObject can be price, name, star rating, or guest rating
+                         //sortObject can be price, name, star, or hdc_rating
  };
 for FILTER:
  {
