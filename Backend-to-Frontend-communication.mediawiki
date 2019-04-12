@@ -179,7 +179,12 @@ Frontend sends to Backend(DONE):
    discounts,
    NEW:
    rewardPointsUsed,
-   rewardPointsEarned
+   rewardPointsEarned,
+   numberOfNights,
+   total,
+   taxesAndFees,
+   rewardDiscount,
+}
 ----
 
 
