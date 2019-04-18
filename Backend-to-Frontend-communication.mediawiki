@@ -213,6 +213,8 @@ Nothing --> User Info is checked from Passport JWT token
 for logged in user(EXPECT UPDATE):
  Backend sends to Frontend:
    result: [{
+     name: String,
+     price: String,
      bookingID: String,
      img: String (url of the img),
      city: String,
@@ -228,10 +230,13 @@ for logged in user(EXPECT UPDATE):
      subtotal: Number,
      discount: Number,
      total: Number,
-     discount: Number,
+     taxesAndFees: Number,
      rewardPointsUsed: Number,
      rewardPointsEarned: Number,
-     reservedDate: Date    
+     rewardDiscount: Number,
+     reservedDate: Date,
+     starReview: Number,
+     comment: String    
 }]
 
 for not-logged in user:(DONE)
