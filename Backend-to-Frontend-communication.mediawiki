@@ -296,6 +296,13 @@ Backend sends to Frontend:
     bookingID:
     newCheckIn:
     newCheckOut:
+    newSubtotal:
+    newTotal:
+    newPointsused:
+    newPointEarned:
+    newDiscount:
+    newRewardsDiscount:
+    newTaxesAndFees:
   }
 
 '''api route `/api/booking/changeReservation`
